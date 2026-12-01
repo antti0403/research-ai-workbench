@@ -76,10 +76,12 @@ class WorkbenchTests(unittest.TestCase):
         self.assertEqual(destination.read_text(encoding='utf-8'), 'Human paper workflow')
         self.assertEqual(state['profiles']['paperqa']['status'], 'failed')
 
-    def test_writing_copied_engine_installs_adaptation_and_license_offline(self):
+    def test_writing_copied_engine_installs_bundled_skills_and_licenses_offline(self):
         w.main(['setup', '--workspace', str(self.root), '--offline'])
         destination = self.root / '.agents/skills/anti-defensive-writing'
+        academic_writing = self.root / '.agents/skills/academic-writing'
         self.assertFalse(destination.exists())
+        self.assertFalse(academic_writing.exists())
         engine = self.root / '.workbench/kit' / w.VERSION / 'workbench.py'
         spec = importlib.util.spec_from_file_location('copied_writing_engine', engine)
         copied = importlib.util.module_from_spec(spec)
@@ -91,6 +93,8 @@ class WorkbenchTests(unittest.TestCase):
             self.assertFalse(copied.apply_profile(self.root, state, {'extensions': ['writing']}, True))
         self.assertEqual(before, copied.tree_hashes(destination))
         self.assertEqual(before, w.tree_hashes(w.ROOT / 'skills/anti-defensive-writing'))
+        self.assertEqual(copied.tree_hashes(academic_writing), w.tree_hashes(w.ROOT / 'skills/academic-writing'))
+        self.assertEqual(state['skills']['academic-writing']['host_discovery'], 'not verified')
         self.assertTrue((destination / 'UPSTREAM_LICENSE').is_file())
         source = state['skills']['anti-defensive-writing']['source']
         self.assertEqual(source['repo'], 'Adkid-Zephyr/anti-defensive-writing-Skill')

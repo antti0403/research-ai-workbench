@@ -16,6 +16,8 @@ For an existing project, read its instructions and relevant note or index before
 
 An overview does not require every equation or implementation parameter. A focused question does not require another paper summary. Follow the user's requested scope; when evidence is missing, state what is missing and what the available source still supports.
 
+For an unfamiliar paper, start with the abstract, key figures or tables, and conclusion when available. Locate the concrete change from earlier work, the actual comparator, the measures and conditions, and the main claims. Use this overview to decide which evidence needs a full-text check.
+
 ## Keep the source attached to the claim
 
 Identify the exact source version and whether it is full text, an excerpt, or an abstract. Check the original page for a figure or formula that text extraction does not preserve. Metadata and search snippets help locate sources; they do not establish what an experiment proves.
@@ -27,6 +29,8 @@ For a conclusion that may guide later work, retain:
 For example, “the reported test reduces error at the selected load” is narrower than “the method is more accurate.” Describe the authors' claim separately from what you have checked. Do not use a published paper's figure number to cite a different preprint without confirming the match.
 
 When comparing methods, distinguish a complete-method benchmark, an ablation, a condition contrast, and feature coverage. Check the comparison's actual model or data, operating conditions, tuning, resources, and measures. Unequal tests may still be informative, but their results need an explicit boundary. Read the [acceptance cases](RESEARCH_ACCEPTANCE.md) for concrete examples.
+
+Check whether the primary evidence supports the direction and size of each important effect. Separate the reported observation from the proposed explanation, and consider alternative explanations that fit the conditions. For example, an unreported tuning setting stays unknown. An error observed in one model supports a conclusion about that test, with applicability to a different setting still to be checked.
 
 ## Improve the same note
 

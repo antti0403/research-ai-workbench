@@ -1,6 +1,10 @@
 # Compatibility and verification
 
-Updated: 2026-10-22 for repository 0.3.8. Tests use temporary workspaces and synthetic or public inputs, separate from private research. Results below retain the release actually tested.
+Updated: 2026-12-01 for repository 0.3.9. Tests use temporary workspaces and synthetic or public inputs. Results below retain the release actually tested.
+
+## 0.3.9 paper screening and academic writing
+
+Local checks on macOS arm64 with Python 3.14.4 passed 54 tests, with one Windows-only skip. The offline launcher and copied engine passed. All six historical upgrade snapshots passed, including 0.3.8. The writing-profile check verified that offline preparation copies the prose reference and licenses with the skill and keeps the existing Anti Defensive Writing skill available. Native host invocation and real manuscript revision remain separate task checks.
 
 ## 0.3.8 progressive reading and research continuation
 

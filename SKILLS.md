@@ -4,11 +4,12 @@ Use [SETUP.md](SETUP.md) to select for a task and [Automation](docs/AUTOMATION.m
 
 ## Current catalog
 
-Repository 0.3.8 installs two original MIT-licensed foundation skills: `research-workbench` for setup and research continuation, and `research-reading` for progressive source-linked reading and comparisons. Optional bundles are defined in [registry.json](registry.json).
+Repository 0.3.9 installs two original MIT-licensed foundation skills: `research-workbench` for setup and research continuation, and `research-reading` for progressive source-linked reading and comparisons. Optional bundles are defined in [registry.json](registry.json).
 
 | Source | Automatic scope | Limits |
 | --- | --- | --- |
 | Nature Skills | Literature search/reference checks; writing, polishing, and required shared files | Pinned Apache-2.0 root license; nested material may differ |
+| Academic Writing | Bundled skill in the optional `writing` profile | Drafting, revision, terminology, citations, and formatting from confirmed evidence and requirements. See the [workflow](docs/WRITING.md). |
 | Text-watermark rewriting | `watermarks` prepares `research-watermarks` for direct rewriting with the current conversation model | No extra API or service; [default workflow](docs/WATERMARKS.md). The opt-in `watermarks-api` profile retains the pinned MIT upstream client/runtime for standalone automation. |
 | Anti Defensive Writing | Adapted academic framing skill in the optional `writing` profile | Bundled MIT adaptation of Adkid-Zephyr at `82d31402caa0db1790026824399044538483171b`; retains material unfavorable findings and necessary qualifications; see [workflow](docs/WRITING.md) |
 | Scientific Agent Skills | MATLAB guidance, SymPy, units/uncertainty | Pinned MIT source and individual file hashes; MATLAB itself is not installed |

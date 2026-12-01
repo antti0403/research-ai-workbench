@@ -1,5 +1,5 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
-<!-- workbench-release: 0.3.8 -->
+<!-- workbench-release: 0.3.9 -->
 
 # Research AI Workbench
 
@@ -77,7 +77,7 @@ bash install.sh
 
 需要补充文献时，可复用已连接的 **Undermind** 插件找候选论文、追踪引用关系和分析可用 PDF。选中的原文与书目继续保存在 Zotero 或已有文献库，核实后的理解写入 Obsidian 或现有笔记。详见可选的[文献工作流](docs/LITERATURE.md)；安装器不负责安装该服务、登录账号或购买订阅。
 
-写论文或修改正文时，**writing** 模块会加入基于 Adkid-Zephyr 原作改编的 **Anti Defensive Writing 学术写作原则**：围绕有证据的贡献组织文章、减少重复辩解，同时保留影响结论的结果和必要限定。详见[写作工作流](docs/WRITING.md)。
+写论文或修改正文时，**writing** 模块提供 **Academic Writing** 技能。它从已有证据组织论证，润色表达，并核对术语、引文和稿件格式。需要专门调整贡献的表述时，可以使用 **Anti Defensive Writing**。详见[写作工作流](docs/WRITING.md)。
 
 需要进行去水印改写时，**watermarks** 默认直接使用当前对话模型，不用另外配置 API、Key、模型或本地服务。详见[使用流程](docs/WATERMARKS.md)。独立服务仅用于明确要求的 API 自动化；改写效果和水印检测分别验证。
 
@@ -107,7 +107,7 @@ python workbench.py doctor --workspace "path/to/project"
 - [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md)：系统平台、Python 版本要求与兼容性边界。
 - [docs/AUTOMATION.md](docs/AUTOMATION.md)：自动化参数配置与 CLI 参考。
 - [docs/WATERMARKS.md](docs/WATERMARKS.md)：当前对话模型直接改写，以及可选的独立 API 方式。
-- [docs/WRITING.md](docs/WRITING.md)：Anti Defensive Writing 与论文起草、润色的衔接。
+- [docs/WRITING.md](docs/WRITING.md)：学术稿件的起草、修订、引文和格式检查。
 - [docs/LITERATURE.md](docs/LITERATURE.md)：Undermind 检索、文献库 PDF 验收与有出处的笔记。
 
 ---
@@ -125,4 +125,4 @@ python workbench.py doctor --workspace "path/to/project"
 - 交互与受控输出准则借鉴了 **ASD-STE100** 标准与 **Andrej Karpathy** 的技术表达建议。
 - 外部集成组件保留各自原始协议，详见 [NOTICE.md](NOTICE.md) 与 [THIRD_PARTY.md](THIRD_PARTY.md)。
 
-仓库版本 **0.3.8**，配置指南 **2.4**。修改记录见 [CHANGELOG.md](CHANGELOG.md)。
+仓库版本 **0.3.9**，配置指南 **2.5**。修改记录见 [CHANGELOG.md](CHANGELOG.md)。

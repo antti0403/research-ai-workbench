@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.9 — 2026-12-01
+
+- Start unfamiliar papers with the available overview material. Identify the actual change, comparator, and conditions before checking central claims against evidence. Separate reported observations, proposed explanations, and applicability to the intended setting.
+- Add the bundled Academic Writing skill to the optional writing profile. Draft from confirmed evidence, edit for natural academic prose, and check terminology, citations, and document conventions. Include source credits and license notices for the prose guidance.
+- Advance the kit to 0.3.9 and the standalone guide to 2.5. Existing dependency pins are unchanged. Add coverage for upgrading from 0.3.8 and copying the new writing skill during offline preparation.
+
 ## 0.3.8 — 2026-10-22
 
 - Add progressive paper reading with focused mechanism explanations, explicit claim/evidence/condition boundaries, and comparator-aware method assessment. Keep user-confirmed reading and deferred implementation distinct from AI drafts and actual project validation.

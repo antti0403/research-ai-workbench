@@ -13,6 +13,8 @@ Follow the recorded research-index location and open the relevant existing note 
 
 Continue from that issue using working tools. Do not repeat onboarding, rescan unrelated tools, or install extensions without a concrete gap. For a selected paper, use `research-reading` or read its installed `SKILL.md` explicitly. Keep useful corrections in the same note and update the existing index only when the research state changes. If the user says the current depth is sufficient, preserve deferred questions and move on. Do not create another status file when the project already has an index.
 
+For academic drafting or revision, use `academic-writing` when available. Work from the current manuscript and the project's confirmed decisions and evidence. The optional `writing` profile provides the skill if an existing tool does not cover the task.
+
 Use the instructions below only for initial configuration, an interrupted installation, or a missing capability. Read `.workbench/install-report.md` and use the installed engine path from START_HERE. Repair failed components before using those components; unaffected research may continue with existing tools. If execution is unavailable, provide a local handoff and mark installation unperformed.
 
 The installer does deterministic setup; you do the research interpretation. Do not call a keyword menu intelligent diagnosis, and do not require another API subscription.

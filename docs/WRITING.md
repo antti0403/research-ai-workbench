@@ -1,25 +1,17 @@
-# Evidence-based writing with Anti Defensive Writing
+# Evidence-based academic writing
 
-The optional `writing` profile includes `nature-writing`, `nature-polishing`,
-their shared resources, and the bundled `anti-defensive-writing` adaptation.
-Select this profile when the next task needs drafting or revision. Existing
-document tools can still handle Word, LaTeX, or presentation output.
+The optional `writing` profile includes the bundled [`academic-writing` skill](../skills/academic-writing/SKILL.md), `anti-defensive-writing`, and the Nature writing and polishing skills with their shared resources. Use existing document tools for Word, LaTeX, or other target formats.
 
 ## Use the skills together
 
 1. Establish the passage's purpose, target language, submission requirements,
    and available evidence. Reuse existing notes and results.
-2. Use `nature-writing` to draft or restructure an argument, or `nature-polishing`
-   for language revision. Use an existing equivalent host capability when suitable.
-3. Apply `anti-defensive-writing` to lead with the strongest supported contribution,
-   remove redundant defensive wording, and connect each finding to its evidence.
-4. Compare the revision with the inputs. Preserve material unfavorable findings,
-   quantitative comparisons, uncertainty, citations, and necessary conditions.
-   Verify the target document format with the relevant document tool.
+2. Use `academic-writing` to organize the argument and check that each claim follows from the supplied evidence. Use `nature-writing`, `nature-polishing`, or an equivalent host tool for specialist support when needed.
+3. Use the [natural prose checks](../skills/academic-writing/references/natural-academic-prose.md) to remove formulaic wording and keep the author's meaning. For a focused contribution-framing pass, use `anti-defensive-writing`.
+4. Compare the revision with the inputs. Check terms, symbols, units, citation links, and the submission template. Preserve comparison conditions, uncertainty, and material findings. When producing a document, inspect its final layout.
 
-The framing skill has no runtime or service dependency. It is bundled in the
-kit and copied into `.agents/skills/anti-defensive-writing` when `writing` is
-selected, including during offline file preparation. Other writing skills still
+The two bundled writing skills have no runtime or service dependency. They are
+copied into `.agents/skills/` when `writing` is selected, including during offline file preparation. Other writing skills still
 need their pinned upstream downloads. Offline preparation can therefore leave
 the overall profile pending. File preparation does not establish host discovery
 or the quality of a real manuscript revision.
@@ -41,15 +33,9 @@ alone do not verify removal. Standalone API automation is an explicit opt-in.
 
 ## Example request
 
-> Use Anti Defensive Writing to revise this abstract. State the main contribution
-> directly, connect it to the supplied results, and remove repeated disclaimers.
-> Preserve numerical values, comparison conditions, unfavorable findings that
-> affect the conclusion, and necessary qualifications. Return the revised text
-> in the draft's language and briefly explain material changes.
+> Use academic-writing to revise this results paragraph. Name the measured quantity, state the finding with the tested conditions, and check its citation. Keep any result that affects the conclusion. Return the revision in the manuscript's language.
 
-The invocation name is `$anti-defensive-writing`. Hosts without native discovery
-can read `.agents/skills/anti-defensive-writing/SKILL.md` explicitly. Record a real
-invocation and its output in the local workbench configuration.
+Invoke `$academic-writing` or read `.agents/skills/academic-writing/SKILL.md` explicitly. Record a real invocation and its output in the local workbench configuration.
 
 ## Adaptation and attribution
 
