@@ -1,6 +1,6 @@
 # Research AI Workbench Setup Guide
 
-Version **2.4**, 2026-10-22. Prepare a common foundation, continue existing research, select tools for an actual gap, and verify the result. Use Codex by default if no suitable agent is selected; adapt to an existing agent when possible.
+Version **2.5**, 2026-12-01. Prepare a common foundation, continue existing research, select tools for an actual gap, and verify the result. Use Codex by default if no suitable agent is selected; adapt to an existing agent when possible.
 
 This is a complete standalone guide. Give the AI this file for agent-driven setup, or the [repository](https://github.com/antti0403/research-ai-workbench) for its installer. This file alone does not contain the program, dependencies, accounts, models, or commercial licenses. Instructions are in English; conversation follows the user's language and deliverables follow their target requirements.
 
@@ -246,6 +246,8 @@ Record rule path/scope and current-session loading. Check later-session loading 
 
 Verify the selected paper's identity, version, and available scope: full text, excerpt, or abstract. Reuse the reference library and existing note. For an overview, explain the problem, core idea, contribution, decisive evidence, and boundaries. When a whole-paper note is requested or part of the agreed workflow, save a concise **AI first-pass draft** with source locations and a few useful unresolved questions. A question about one paragraph, figure, or formula can be answered directly without creating a whole-paper note.
 
+For an unfamiliar paper, start from the available abstract, key figures or tables, and conclusion. Identify the change compared with earlier work and record the actual comparator, measures, conditions, and main claims. For key effects, check direction and magnitude against the underlying evidence. Consider other explanations supported by the design and keep unreported settings unknown. State what was observed, how the authors explain it, and which conditions limit its applicability.
+
 For a mechanism question, establish the objects and connections, explain the relevant change and intermediate responses, and retain feedback, assumptions, and limits. Inspect source figures when layout or arrows matter. Use formulas or examples only to resolve the current gap; label teaching examples as illustrative. For comparison or reproduction, examine the necessary definitions, derivations, parameters, and implementation separately. Summary requests do not require exhaustive derivation.
 
 For each central claim, connect it to original evidence and a concrete locator, its conditions, and its support scope. Preserve the distinction between proof, simulation, experiment, and the project's own execution. Identify the actual comparator and whether the evidence is a complete-method benchmark, an ablation, a condition contrast, or functional coverage; mixed evidence can have multiple labels. State unequal conditions or missing metrics before drawing a ranking. A capability demonstration alone does not prove superiority.
@@ -254,15 +256,22 @@ After substantive discussion, improve the same note with useful corrections and 
 
 Before writing, map claims to source passages, derivations, or actual outputs. Return to reading/testing when evidence is missing. This is workflow guidance, not an institution's formal requirement.
 
-### Academic writing and Anti Defensive Writing
+### Academic writing
 
 When academic drafting or revision is the next task, the optional `writing` profile
-combines Nature writing/polishing and shared resources with the bundled
-`anti-defensive-writing` skill. Use existing document tools for the target format.
-Draft from the available evidence, then apply the framing pass: state the central
-supported contribution, connect each result to its claim, and remove apologies,
-repeated disclaimers, and hedges that add no information. Keep local edits local
-and use the draft's language unless the user requests another language.
+provides `academic-writing`, `anti-defensive-writing`, and the Nature writing and
+polishing skills with their shared resources. Use existing document tools for the target format.
+
+Work from the agreed research scope and the available evidence. Identify the
+section's purpose, reader, language, and submission requirements. Connect each
+technical concept to the problem it addresses. In a method description, connect
+inputs, actions, and observable effects. Use field-standard terms and symbols
+consistently across the text, tables, and figures. Check citations and the verified
+template for headings, fonts, captions, and numbering. Keep local edits local
+and recheck the finished document after conversion.
+
+For a focused framing pass, lead with the supported contribution, connect each
+result to its claim, and remove repetitive qualifications that add no information.
 
 Preserve material unfavorable findings, quantitative values, baselines, evaluation
 conditions, uncertainty, and citations. Do not change success criteria to hide an
@@ -275,11 +284,11 @@ The skill is an MIT-licensed adaptation of Adkid-Zephyr's
 [Anti-Defensive Writing](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/tree/82d31402caa0db1790026824399044538483171b),
 reviewed on 2026-10-15. It replaces upstream rules about avoiding admissions of
 loss or changing comparison frames with the reporting requirements above. The
-skill and retained upstream license are copied with the selected writing profile,
-including offline file preparation; other writing downloads may remain pending.
-No new runtime or service is needed by this skill. Invoke `$anti-defensive-writing`,
-or read `.agents/skills/anti-defensive-writing/SKILL.md` when native discovery is
-unavailable. Verify a real revision separately from file installation.
+two bundled skills and their upstream license notices are copied with the selected
+writing profile, including offline preparation. Other writing downloads may
+remain pending. Invoke `$academic-writing` or read
+`.agents/skills/academic-writing/SKILL.md` explicitly. Use `$anti-defensive-writing`
+for a focused framing pass. Verify a real revision separately from file installation.
 
 ### Text-watermark rewriting with the current model
 
@@ -354,4 +363,4 @@ Later runs follow configuration links to the existing research index and current
 - [ASD-STE100 Issue 9](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf) and [ASD FAQ](https://www.asd-ste100.org/STE_faq.html): terminology, sentences, procedures, descriptive writing, and rewriting; review included Rule 1.11, Sections 4–6, and Rule 9.1. Borrowed principles are not compliance certification.
 - [Karpathy's post](https://x.com/karpathy/status/2105819303471976479), read through a [public mirror](https://x.twstalker.com/karpathy/status/2105819303471976479) because X was inaccessible: loose STE style and presentation suggestions, not evidence that richer formats always work better.
 
-Skill sources were reviewed on 2026-10-02; communication and persistent-instruction sources on 2026-10-03. Edition 2.4 adds progressive paper reading, explicit comparison evidence, continuation through an existing research index, and scoped research-output acceptance. Existing current-model revision, optional API automation, Undermind, and PaperQA routes retain their separate authorization and verification boundaries. No new domain runtime is required. Installer checks are documented separately in the repository compatibility record. Complete setup for another user's computer remains subject to target checks; this guide is not a vendor deployment promise.
+Skill sources were reviewed on 2026-10-02; communication and persistent-instruction sources on 2026-10-03. Edition 2.5 adds an initial paper overview, more targeted evidence checks, and an academic-writing workflow for arguments, terminology, citations, and formatting. No new domain runtime is required. Installer checks are documented separately in the repository compatibility record. Verify setup and a real task on the target machine.

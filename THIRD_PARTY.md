@@ -6,8 +6,8 @@ Existing component reviews are retained from 2026-10-03; the Undermind interoper
 
 | Material | Relationship to this project |
 | --- | --- |
-| Installer, launchers, helpers, tests, `research-workbench`, `research-reading`, `research-paperqa`, guide and templates | Developed for this project with AI assistance. The project's MIT license covers these original contributions. External ideas and APIs are credited below. |
-| Third-party skills | The modified Anti Defensive Writing skill is bundled with its upstream MIT license. Other selected third-party skills are downloaded using catalog revisions and hashes. |
+| Installer, launchers, helpers, tests, `research-workbench`, `research-reading`, `research-paperqa`, `academic-writing` workflow, guide and templates | Developed for this project with AI assistance. The project's MIT license covers these original contributions. External ideas and APIs are credited below. |
+| Third-party skills and adapted guidance | Anti Defensive Writing and the natural academic prose reference carry upstream MIT notices. Other selected third-party skills are downloaded using catalog revisions and hashes. |
 | Python, uv, Python packages and their native libraries/fonts | Not bundled here. Obtained or reused during setup; their distributions keep their own licenses. |
 | Paper example | An attributed abstract paraphrase in `examples/attention-abstract.md`, not a reproduced paper, figure, or full-text review. |
 | Video, transcript, social post, ASD-STE100 and product documentation | Linked sources of ideas or technical guidance. Their distributions are not included or relicensed. |
@@ -31,6 +31,12 @@ Existing component reviews are retained from 2026-10-03; the Undermind interoper
 - **Use:** Optional `writing` profile installs the bundled `anti-defensive-writing` adaptation. It requires no additional runtime or service and complements drafting/polishing tools.
 - **Modifications:** Condensed into one canonical English skill with multilingual output. Retains contribution-first organization and removal of redundant defensive wording. Replaces unconditional instructions about never admitting losses, suppressing weaknesses, or changing evaluation frames with material-result disclosure, transparent evaluation changes, necessary nearby qualifications, and evidence-matched claims. Adds local-edit scope and reviewer-response handling. It is not an unchanged upstream installation.
 - **Included material:** Adapted `SKILL.md` and complete root MIT license only. Upstream plugins, installers, scripts, images, and prompt packs are not bundled or executed. Preserve the original copyright/license and the modification notice with redistributed adaptations.
+
+### Natural academic prose
+
+- **Sources:** Siqi Chen's [Humanizer 4.0.0](https://github.com/blader/humanizer/blob/3e5f816b5609c4002aebb69f12c6476fe3347d0a/SKILL.md) and 歸藏's [Humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md), reviewed at the linked revisions on 2026-12-01.
+- **Notices:** The pinned root MIT texts are retained as [Humanizer license](skills/academic-writing/references/LICENSE-humanizer.txt) and [Humanizer-zh license](skills/academic-writing/references/LICENSE-humanizer-zh.txt).
+- **Use and modifications:** The bundled [prose checks](skills/academic-writing/references/natural-academic-prose.md) adapt selected editing principles to academic text. They add manuscript-specific checks for evidence, terminology, quantitative claims, citations, and author preferences. Only the workbench reference and the license notices are distributed. The workbench does not download the upstream skills or their nested resources.
 
 ### Scientific Agent Skills
 

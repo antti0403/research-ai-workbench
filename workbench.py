@@ -24,7 +24,7 @@ import venv
 import zipfile
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.3.8'
+VERSION = '0.3.9'
 FOUNDATION_SKILLS = ('research-workbench', 'research-reading')
 REGISTRY = json.loads((ROOT / 'registry.json').read_text(encoding='utf-8'))
 MAX_DOWNLOAD = 80 * 1024 * 1024
@@ -525,7 +525,7 @@ Engine: `{kit}/workbench.py`. Use `python` with a working Python 3.11+ executabl
 
 For literature discovery, read `{kit}/docs/LITERATURE.md`. Reuse a connected Undermind provider for candidates and citation expansion, save selected original PDFs in your reference manager, and keep verified understanding in your existing notes. The service is optional and is not a catalog profile. Record its connection and actual task checks separately.
 
-For academic drafting or revision, select the writing profile when needed and read `{kit}/docs/WRITING.md`. Its anti-defensive-writing skill complements drafting and polishing: lead with supported contributions, retain material unfavorable findings, and keep necessary conditions beside their claims.
+For academic drafting or revision, use academic-writing if available, or select the writing profile when needed. Read `{kit}/docs/WRITING.md` for evidence-based drafting, terminology, citations, and manuscript formatting. For a focused pass on contribution framing, use anti-defensive-writing.
 
 For requested text-watermark rewriting, select watermarks and read `{kit}/docs/WATERMARKS.md`. Use the model already serving this conversation to rewrite selected prose; no separate API, key, model, or server is required. Preserve the source and compare factual meaning and protected spans. Existing API configuration does not change this default. Only an explicit standalone-service or API-driven batch request uses watermarks-api and `{kit}/docs/WATERMARKS_API.md`. Wording changes alone do not verify vendor-watermark removal.
 

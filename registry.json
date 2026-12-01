@@ -1,5 +1,5 @@
 {
-  "version": "0.3.8",
+  "version": "0.3.9",
   "core_requirements": [
     "pypdf==6.19.0"
   ],
@@ -311,6 +311,10 @@
     "research-paperqa": {
       "source": "workbench",
       "path": "skills/research-paperqa"
+    },
+    "academic-writing": {
+      "source": "workbench",
+      "path": "skills/academic-writing"
     },
     "anti-defensive-writing": {
       "source": "anti-defensive-writing",
@@ -651,13 +655,14 @@
     "writing": {
       "purpose": "Draft or polish existing evidence-based prose",
       "skills": [
+        "academic-writing",
         "nature-shared",
         "nature-writing",
         "nature-polishing",
         "anti-defensive-writing"
       ],
       "requirements": [],
-      "limits": "Use Anti Defensive Writing for contribution-first framing with evidence and material findings preserved. Prefer existing document tools. Source evidence, output language, and host invocation need task checks."
+      "limits": "Use academic-writing for drafting and revision, including terminology, citations, and formatting. Use Anti Defensive Writing for a focused framing pass. Verify the source evidence, target conventions, and host invocation."
     },
     "symbolic": {
       "purpose": "Exact mathematical derivations",

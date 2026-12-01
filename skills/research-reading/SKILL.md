@@ -5,7 +5,9 @@ description: Read selected research papers or excerpts with the user, explain me
 
 # Read at the depth the task needs
 
-Start from the user's current question and existing paper note or project index. Confirm the source, version, and available scope: full text, excerpt, or abstract. Reuse existing reference libraries and tools. If a source cannot be read, explain the evidence gap and answer only within the available material.
+Start from the user's current question and existing paper note or project index. Apply the project's instructions on sources, learning, and saving notes. Confirm the source, version, and available scope: full text, excerpt, or abstract. Reuse existing reference libraries and tools. If a source cannot be read, explain the evidence gap and answer only within the available material.
+
+For an unfamiliar paper or a first screening, use the available abstract, key figures or tables, and conclusion to establish the problem and system, the concrete change from earlier work, the comparator, and the reported measures, conditions, or time scale. Identify the main claims and the evidence each would require. Use this overview to choose what to read closely.
 
 Choose the depth from the request; do not make every question a full review:
 
@@ -17,6 +19,10 @@ Choose the depth from the request; do not make every question a full review:
 Answer in the user's language while respecting the deliverable's required language. A language preference alone does not call for full-paper translation or bilingual notes. Separate source facts, your explanation, hypotheses, and actual checks; preserve terminology, units, uncertainty, and claim strength. Keep assumptions and source locations beside the conclusions they qualify.
 
 ## Match the conclusion to the evidence
+
+Give priority to claims about causes, mechanisms, performance limits, and generalization. Check whether the cited figure, table, or derivation supports the reported direction and size of the effect. Identify prerequisites, tradeoffs, and plausible alternative explanations such as unequal baseline tuning, narrower conditions, or extra resources.
+
+Separate reported observations from the authors' explanation. Mark unreported details as unknown and keep untested capabilities open. Bound performance claims to the models, conditions, and scale tested, and state what would need checking in the intended setting.
 
 For each material comparison, name the comparator and identify the kind of evidence:
 

@@ -1,5 +1,5 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
-<!-- workbench-release: 0.3.8 -->
+<!-- workbench-release: 0.3.9 -->
 
 # Research AI Workbench
 
@@ -77,7 +77,7 @@ For an existing project, send:
 
 For literature discovery, a connected **Undermind** plugin can find candidates, follow citation relationships, and analyze available PDFs. Keep selected original PDFs and citation records in Zotero or your reference manager, and verified understanding in Obsidian or your existing notes. See the optional [literature workflow](docs/LITERATURE.md); the installer does not install the service, sign in, or buy a subscription.
 
-For academic drafting and revision, the **writing** profile adds **Anti Defensive Writing**, adapted from Adkid-Zephyr: organize prose around supported contributions, remove redundant defensive wording, and preserve material findings and qualifications. See the [writing workflow](docs/WRITING.md).
+For academic drafting and revision, the **writing** profile includes **Academic Writing** for evidence-based argument, natural prose, terminology, citations, and manuscript formatting. **Anti Defensive Writing** is available for a focused pass on how a contribution is presented. See the [writing workflow](docs/WRITING.md).
 
 For requested text-watermark rewriting, **watermarks** uses the model already serving your conversation. No extra API, key, model, or server is needed. See [the workflow](docs/WATERMARKS.md). The standalone service remains optional for explicit API-driven automation; watermark removal requires separate verification.
 
@@ -107,7 +107,7 @@ The installer only fetches public open-source packages. It does not upload resea
 - [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md): Tested operating systems, Python versions, and limits.
 - [docs/AUTOMATION.md](docs/AUTOMATION.md): Reference for unattended profiles and CLI arguments.
 - [docs/WATERMARKS.md](docs/WATERMARKS.md): Rewrite with the current conversation model; optional standalone API route.
-- [docs/WRITING.md](docs/WRITING.md): Contribution-first drafting and revision with Anti Defensive Writing.
+- [docs/WRITING.md](docs/WRITING.md): Academic drafting, revision, citations, and formatting.
 - [docs/LITERATURE.md](docs/LITERATURE.md): Undermind discovery, verified reference-manager PDFs, and source-linked notes.
 
 ---
@@ -125,4 +125,4 @@ Acknowledgements:
 - Communication principles borrow from **ASD-STE100** and **Andrej Karpathy**'s technical presentation notes.
 - Third-party components retain their respective licenses. See [NOTICE.md](NOTICE.md) and [THIRD_PARTY.md](THIRD_PARTY.md) for full attribution.
 
-Release **0.3.8**, setup guide **2.4**. See the [changelog](CHANGELOG.md).
+Release **0.3.9**, setup guide **2.5**. See the [changelog](CHANGELOG.md).
